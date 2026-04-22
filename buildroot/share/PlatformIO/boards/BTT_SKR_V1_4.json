@@ -1,0 +1,26 @@
+{
+  "build": {
+    "core": "lpc1768",
+    "cpu": "cortex-m3",
+    "extra_flags": "-DLPC1768",
+    "f_cpu": "100000000L",
+    "mcu": "lpc1768",
+    "variant": "Marlin"
+  },
+  "connectivity": ["serial", "ethernet", "can"],
+  "debug": {
+    "jlink_device": "LPC1768",
+    "onboard_tools": ["jlink"],
+    "svd_path": "LPC176x.svd"
+  },
+  "frameworks": ["arduino"],
+  "name": "BigTreeTech SKR V1.4",
+  "upload": {
+    "maximum_ram_size": 32768,
+    "maximum_size": 507904,
+    "protocol": "custom",
+    "script": "Marlin/src/HAL/LPC1768/upload_extra_script.py"
+  },
+  "url": "https://github.com/bigtreetech/BIGTREETECH-SKR-V1.4",
+  "vendor": "BigTreeTech"
+}

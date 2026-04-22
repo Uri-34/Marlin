@@ -1,0 +1,11 @@
+*.bin
+*.elf
+*.hex
+*.o
+*.a
+.pio/
+.platformio/
+build/
+.output/
+*.swp
+*~

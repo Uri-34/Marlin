@@ -1,0 +1,70 @@
+//
+// !!! WARNING !!! AUTO-GENERATED FILE!
+// PLEASE DO NOT MODIFY IT AND USE "platformio.ini":
+// https://docs.platformio.org/page/projectconf/section_env_build.html#build-flags
+//
+{
+    "configurations": [
+        {
+            "name": "PlatformIO",
+            "includePath": [
+                "/home/u34/Рабочий стол/work/Marlin-2.1.2.7-SKRv1.4-2209x3-4988x2/Marlin",
+                "/home/u34/Рабочий стол/work/Marlin-2.1.2.7-SKRv1.4-2209x3-4988x2/.pio/libdeps/LPC1768/TMCStepper/src",
+                "/home/u34/.platformio/packages/framework-arduino-lpc176x/libraries/Servo/src",
+                "/home/u34/Рабочий стол/work/Marlin-2.1.2.7-SKRv1.4-2209x3-4988x2/Marlin/src/HAL/LPC1768/include",
+                "/home/u34/Рабочий стол/work/Marlin-2.1.2.7-SKRv1.4-2209x3-4988x2/Marlin/src/HAL/LPC1768/u8g",
+                "/home/u34/.platformio/packages/framework-arduino-lpc176x/cores/arduino",
+                "/home/u34/.platformio/packages/framework-arduino-lpc176x/system/CMSIS/include",
+                "/home/u34/.platformio/packages/framework-arduino-lpc176x/system/CMSIS/lib",
+                "/home/u34/.platformio/packages/framework-arduino-lpc176x/system/lpc176x",
+                "/home/u34/Рабочий стол/work/Marlin-2.1.2.7-SKRv1.4-2209x3-4988x2/.pio/libdeps/LPC1768/Adafruit NeoPixel",
+                "/home/u34/.platformio/packages/framework-arduino-lpc176x/libraries/LiquidCrystal/src",
+                ""
+            ],
+            "browse": {
+                "limitSymbolsToIncludedHeaders": true,
+                "path": [
+                    "/home/u34/Рабочий стол/work/Marlin-2.1.2.7-SKRv1.4-2209x3-4988x2/Marlin",
+                    "/home/u34/Рабочий стол/work/Marlin-2.1.2.7-SKRv1.4-2209x3-4988x2/.pio/libdeps/LPC1768/TMCStepper/src",
+                    "/home/u34/.platformio/packages/framework-arduino-lpc176x/libraries/Servo/src",
+                    "/home/u34/Рабочий стол/work/Marlin-2.1.2.7-SKRv1.4-2209x3-4988x2/Marlin/src/HAL/LPC1768/include",
+                    "/home/u34/Рабочий стол/work/Marlin-2.1.2.7-SKRv1.4-2209x3-4988x2/Marlin/src/HAL/LPC1768/u8g",
+                    "/home/u34/.platformio/packages/framework-arduino-lpc176x/cores/arduino",
+                    "/home/u34/.platformio/packages/framework-arduino-lpc176x/system/CMSIS/include",
+                    "/home/u34/.platformio/packages/framework-arduino-lpc176x/system/CMSIS/lib",
+                    "/home/u34/.platformio/packages/framework-arduino-lpc176x/system/lpc176x",
+                    "/home/u34/Рабочий стол/work/Marlin-2.1.2.7-SKRv1.4-2209x3-4988x2/.pio/libdeps/LPC1768/Adafruit NeoPixel",
+                    "/home/u34/.platformio/packages/framework-arduino-lpc176x/libraries/LiquidCrystal/src",
+                    ""
+                ]
+            },
+            "defines": [
+                "LPC176X_FRAMEWORK",
+                "TARGET_LPC1768",
+                "F_CPU=100000000L",
+                "MCU_LPC1768",
+                "PIO_PLATFORM_VERSION=1003UL",
+                "PIO_FRAMEWORK_VERSION=2009UL",
+                "PLATFORMIO=60119",
+                "__MARLIN_FIRMWARE__",
+                "NDEBUG",
+                "U8G_HAL_LINKS",
+                "PLATFORM_M997_SUPPORT",
+                "USB_PRODUCT=\"FC-SKR\"",
+                "USB_SERIAL=\"2026-001\"",
+                "USB_MANUFACTURER=\"K-Service\"",
+                "ARDUINO_ARCH_LPC176X",
+                "ARDUINOLPC=10805",
+                ""
+            ],
+            "cppStandard": "gnu++17",
+            "compilerPath": "/home/u34/.platformio/packages/toolchain-gccarmnoneeabi/bin/arm-none-eabi-gcc",
+            "compilerArgs": [
+                "-mthumb",
+                "-mcpu=cortex-m3",
+                ""
+            ]
+        }
+    ],
+    "version": 4
+}
